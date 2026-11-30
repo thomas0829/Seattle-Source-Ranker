@@ -17,12 +17,12 @@ A comprehensive system that collects, validates, and ranks open source projects 
 
 ## Latest Statistics
 
-- **470,005 projects** tracked across Seattle's developer community
-- **3,049,314 total stars** accumulated by Seattle projects
+- **470,293 projects** tracked across Seattle's developer community
+- **3,061,982 total stars** accumulated by Seattle projects
 - **30,000 users** collected in latest run
-- **1,246 Python projects** published on PyPI (1.95% of Python projects)
+- **1,253 Python projects** published on PyPI (1.95% of Python projects)
 - **28 Python projects** in global Top 15,000 PyPI packages (0.07% of Python projects)
-- Last updated: 2026-11-23 01:40:32 PST
+- Last updated: 2026-11-30 01:43:03 PST
 
 ---
 
