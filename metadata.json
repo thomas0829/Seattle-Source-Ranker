@@ -1,62 +1,62 @@
 {
   "languages": {
     "Other": {
-      "total": 133465,
-      "pages": 2670
+      "total": 133604,
+      "pages": 2673
     },
     "JavaScript": {
-      "total": 99447,
-      "pages": 1989
+      "total": 99370,
+      "pages": 1988
     },
     "Python": {
-      "total": 64544,
-      "pages": 1291
+      "total": 65011,
+      "pages": 1301
     },
     "HTML": {
-      "total": 44072,
+      "total": 44066,
       "pages": 882
     },
     "Java": {
-      "total": 28041,
+      "total": 28008,
       "pages": 561
     },
     "TypeScript": {
-      "total": 23892,
-      "pages": 478
+      "total": 24076,
+      "pages": 482
     },
     "Jupyter Notebook": {
-      "total": 19427,
-      "pages": 389
+      "total": 19465,
+      "pages": 390
     },
     "C#": {
-      "total": 17222,
-      "pages": 345
+      "total": 17166,
+      "pages": 344
     },
     "Ruby": {
-      "total": 14688,
+      "total": 14675,
       "pages": 294
     },
     "CSS": {
-      "total": 13837,
+      "total": 13847,
       "pages": 277
     },
     "C++": {
-      "total": 13318,
-      "pages": 267
+      "total": 13353,
+      "pages": 268
     },
     "All": {
-      "total": 471953,
+      "total": 472641,
       "pages": 200,
-      "max_score": 879860,
+      "max_score": 880145,
       "min_score": 120000
     },
     "Python_PyPI": {
-      "total": 64544,
-      "pages": 1291,
-      "max_score": 864432,
-      "min_score": 158715
+      "total": 65011,
+      "pages": 1301,
+      "max_score": 876012,
+      "min_score": 158657
     }
   },
   "page_size": 50,
-  "last_updated": "2026-12-07 01:41:35 PST"
+  "last_updated": "2026-12-14 01:28:36 PST"
 }
